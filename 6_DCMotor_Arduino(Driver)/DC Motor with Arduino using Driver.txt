@@ -1,0 +1,38 @@
+int IN1 = 8;
+int IN2 = 10; 
+void setup()
+
+{
+
+pinMode(IN1, OUTPUT); pinMode(IN2, OUTPUT);
+
+}
+
+void loop()
+
+{
+
+digitalWrite(IN1, HIGH);
+
+// Motor in forward
+
+digitalWrite(IN2, LOW); delay(2000);
+
+
+digitalWrite(IN1,LOW);
+
+// Motor in Reverse
+
+digitalWrite(IN2, HIGH); delay(2000);
+
+}
+
+
+
+/* Connections
+
+Ard 8 to driver in1 
+Ard 10 to driver in 2
+DC motor to j1
+Vcc-5v
+Gnd to gnd */
